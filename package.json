@@ -8,7 +8,7 @@
     "bump": "node tools/catalog.mjs bump",
     "test": "node --test test.mjs"
   },
-  "distributionRepo": "",
+  "distributionRepo": "TonyLeung47/qbtutil",
   "devDependencies": {
     "playwright-core": "^1.66.1"
   }
