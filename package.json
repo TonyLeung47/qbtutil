@@ -1,0 +1,15 @@
+{
+  "name": "userscripts",
+  "private": true,
+  "scripts": {
+    "sync": "node tools/catalog.mjs sync",
+    "check": "node tools/catalog.mjs check",
+    "new": "node tools/catalog.mjs new",
+    "bump": "node tools/catalog.mjs bump",
+    "test": "node --test test.mjs"
+  },
+  "distributionRepo": "",
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
