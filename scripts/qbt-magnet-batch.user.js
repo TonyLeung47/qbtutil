@@ -9,6 +9,8 @@
 // @run-at       document-end
 // @inject-into  content
 // @grant        none
+// @updateURL    https://raw.githubusercontent.com/TonyLeung47/qbtutil/main/scripts/qbt-magnet-batch.user.js
+// @downloadURL  https://raw.githubusercontent.com/TonyLeung47/qbtutil/main/scripts/qbt-magnet-batch.user.js
 // ==/UserScript==
 (() => {
   'use strict';
